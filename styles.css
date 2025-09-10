@@ -1,0 +1,9 @@
+body { font-family: Arial; background: #819cb3; padding: 25px; }
+
+#productos { display: flex; gap: 10px; flex-wrap: wrap; }
+
+.card { background: rgb(73, 135, 177); border: 8px solid #00084e; border-radius: 5px; padding: 10px; width: 150px; text-align: center; }
+
+.card img { width: 100%; border-radius: 10px; }
+
+button { margin-top: 50px; padding: 15px; cursor: pointer; }
